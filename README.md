@@ -126,7 +126,7 @@ prints the settings snippet and writes nothing:
 }
 ```
 
-To have it merged for you, run `amagi-pkgcheck install-hook --write` (or `--settings PATH` for a project file such as `.claude/settings.json`). It keeps the rest of your settings, saves the old file as `settings.json.bak-pkgcheck`, and running it twice adds nothing. Add `--strict` to write the strict version of the command. Restart Claude Code afterward.
+To have it merged for you, run `amagi-pkgcheck install-hook --write` (add `--settings PATH` to write a project file such as `.claude/settings.json` instead). It keeps the rest of your settings, saves the old file as `settings.json.bak-pkgcheck`, and running it twice adds nothing. Add `--strict` to write the strict version of the command. Restart Claude Code afterward.
 
 What the hook does with a call:
 
