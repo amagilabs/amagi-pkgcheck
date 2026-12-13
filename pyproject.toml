@@ -22,6 +22,11 @@ classifiers = [
 ]
 dependencies = []
 
+[project.urls]
+Homepage = "https://amagilabs.ai"
+Source = "https://github.com/amagilabs/amagi-pkgcheck"
+Issues = "https://github.com/amagilabs/amagi-pkgcheck/issues"
+
 [project.optional-dependencies]
 dev = ["pytest>=7.0"]
 

@@ -2,7 +2,7 @@
 
 A Claude Code hook that checks every `pip install`, `npm install` and `uv add` before it runs, and stops the ones that name a package that doesn't exist or is a typo of a popular one. It also checks `requirements.txt`, `pyproject.toml` and `package.json` from the command line.
 
-![demo](assets/demo.gif)
+![demo](https://raw.githubusercontent.com/amagilabs/amagi-pkgcheck/master/assets/demo.gif)
 
 AI coding agents sometimes invent package names, and attackers register the invented names with malware inside (slopsquatting). A model that gets `ERROR: No matching distribution` usually tries another name. A model that finds a freshly registered package installs it. amagi-pkgcheck asks the registry first.
 
@@ -12,14 +12,6 @@ It has no runtime dependencies, sends nothing anywhere except the PyPI and npm r
 
 ```
 pipx install amagi-pkgcheck
-```
-
-It isn't on PyPI yet. Until it is, install from a clone:
-
-```
-git clone https://github.com/amagilabs/amagi-pkgcheck
-cd amagi-pkgcheck
-pipx install .
 ```
 
 Needs Python 3.11+.
