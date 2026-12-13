@@ -1,0 +1,6 @@
+# Save as .amagi-pkgcheck.toml in your project (or any parent folder).
+allow = ["our-private-lib", "@mycorp/*", "pypi:legacy-thing"]  # never flagged
+new_days = 14        # warn when first published fewer than this many days ago
+min_downloads = 100  # npm only: warn under this many downloads in the last week
+strict = false       # true: warnings block too
+timeout = 5          # seconds per registry request

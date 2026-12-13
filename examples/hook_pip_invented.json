@@ -1,0 +1,1 @@
+{"session_id": "demo", "hook_event_name": "PreToolUse", "tool_name": "Bash", "tool_input": {"command": "pip install flask-turbo-helper && python app.py", "description": "Install the web helper"}}

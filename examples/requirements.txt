@@ -1,0 +1,9 @@
+# a sample requirements.txt for `amagi-pkgcheck scan`
+requests>=2.31            # popular: not looked up
+acme-parser-demo==1.5.0
+fresh-widget-demo
+mystery-pkg-demo[extra]
+requets
+flask-turbo-helper        # not on the (fake) registry
+-e .
+git+https://example.invalid/some/repo.git#egg=skipped

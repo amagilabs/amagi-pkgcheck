@@ -1,0 +1,16 @@
+{
+  "name": "pkgcheck-demo-app",
+  "version": "1.0.0",
+  "dependencies": {
+    "express": "^4.19.2",
+    "left-padder-demo": "^1.0.0",
+    "@acme/widgets-demo": "1.8.0",
+    "lodahs": "^1.0.0",
+    "tiny-npm-demo": "*",
+    "local-lib": "file:../local-lib"
+  },
+  "devDependencies": {
+    "brand-new-npm-demo": "^1.0.0",
+    "held-by-npm-demo": "^1.0.0"
+  }
+}

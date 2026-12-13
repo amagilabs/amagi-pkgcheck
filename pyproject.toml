@@ -1,0 +1,42 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "amagi-pkgcheck"
+version = "0.1.0"
+description = "A Claude Code PreToolUse hook and CLI that checks every pip, uv and npm install before it runs: blocks package names that do not exist (slopsquatting) and typosquats of popular packages, warns on brand-new or barely downloaded packages and packages with no source repo."
+readme = "README.md"
+license = { text = "MIT" }
+authors = [{ name = "AmagiLabs (Amagisolutionsgroup, Inc.)", email = "dev@amagisolutionsgroup.com" }]
+requires-python = ">=3.11"
+keywords = ["claude", "claude-code", "hooks", "slopsquatting", "typosquatting", "supply-chain", "security", "pip", "npm", "cli"]
+classifiers = [
+  "Programming Language :: Python :: 3",
+  "License :: OSI Approved :: MIT License",
+  "Operating System :: OS Independent",
+  "Environment :: Console",
+  "Intended Audience :: Developers",
+  "Topic :: Security",
+  "Topic :: Software Development",
+]
+dependencies = []
+
+[project.optional-dependencies]
+dev = ["pytest>=7.0"]
+
+[project.scripts]
+amagi-pkgcheck = "amagi_pkgcheck.cli:main"
+
+[project.urls]
+Homepage = "https://github.com/amagilabs/amagi-pkgcheck"
+Organization = "https://github.com/amagilabs"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+amagi_pkgcheck = ["data/*.txt", "data/*.md"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
